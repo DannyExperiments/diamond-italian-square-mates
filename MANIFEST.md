@@ -1,0 +1,1 @@
+The article and its inputs are in paper/. The full proof in Markdown is in proof/. Enumeration algorithms, finite construction data and exact outputs are in verification/, object/ and receipts/. The separate Lean lemmas appear in formalization/. The animated and interactive figures appear in figures/. SHA256SUMS.txt lists each shipped file apart from itself.

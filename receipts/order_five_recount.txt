@@ -1,0 +1,1 @@
+{'asms': 429, 'transversals': 14, 'signed_transversals': 4, 'multisets_tested': 8568, 'balanced_multisets': 2, 'ordered_latin': 240, 'ordered_signed': 0}

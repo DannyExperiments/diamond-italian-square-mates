@@ -1,0 +1,1 @@
+Internally reviewed, not peer reviewed. Both fixed-diamond classifications passed the mathematical audit, with the order-five exception independently enumerated. The prior-art search is bounded. The complete general classification has not been formalized in Lean.

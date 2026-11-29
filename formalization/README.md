@@ -1,0 +1,3 @@
+Lean 4.30.0 checks two supporting statements in [Fold.lean](Fold.lean). If the first integer in a finite sequence is one and every adjacent sum is two, every entry is one. For every symmetric integer matrix on an arbitrary index type, its signed pairing with a directed triangle minus its transpose is zero. These lemmas apply to the successive diamond products and the large-order signed trade. The coordinate fold, complete construction, alternation of the modified planes, and finite order-five enumeration are justified separately in the paper and exact verifiers. The full classification has a human-readable proof.
+
+Run `lean -DwarningAsError=true Fold.lean` in this directory. Compare the printed axiom lists with [the receipt](../receipts/lean-axioms.txt).

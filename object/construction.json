@@ -1,0 +1,13 @@
+{
+  "latin_slope": 2,
+  "label": "index i=2r maps to r; index i=2r+1 maps to -r-1 modulo n",
+  "signed_large": {
+    "minimum_order": 17,
+    "slope": 2,
+    "zero_based_cycle": [2, 5, 6],
+    "add_plane": 5,
+    "subtract_plane_mod_n": -5
+  },
+  "signed_thirteen": {"slope": 3, "zero_based_cycle": [4, 6, 7], "add_plane": 2, "subtract_plane_mod_n": 10},
+  "signed_eleven": {"slope": 5, "positive_edges": [[1,7],[2,8],[8,1],[7,2]], "add_plane": 9, "subtract_plane_mod_n": 1}
+}

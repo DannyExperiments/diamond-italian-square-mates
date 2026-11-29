@@ -1,0 +1,1 @@
+Build from this directory with `latexmk -pdf main.tex` or `tectonic main.tex` using a TeX bundle with AMS article, amsplain and BibTeX. The only manuscript inputs are main.tex and references.bib. The included PDF is an authorless three-page AMS article.

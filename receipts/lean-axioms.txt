@@ -1,0 +1,2 @@
+'DiamondMates.adjacentProducts' depends on axioms: [propext, Quot.sound]
+'DiamondMates.skewTradeOrthogonal' depends on axioms: [propext, Quot.sound]
